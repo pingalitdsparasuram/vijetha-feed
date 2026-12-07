@@ -1,0 +1,124 @@
+{
+ "version": 2,
+ "updated": "2026-12-07",
+ "news": [
+  {
+   "date": "2026-12-01",
+   "title": "India enters 'High Human Development' for the first time",
+   "detail": "UNDP's Human Development Report 2026 ranks India 127th of 193 with an HDI of 0.700. Iceland is first.",
+   "source": "UNDP HDR 2026",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Google announces AI hub in Visakhapatnam",
+   "detail": "With the AP government, covering AI hardware assembly, energy, MSMEs, education and healthcare.",
+   "source": "News reports",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "India's Q2 FY27 GDP growth at 7.9%",
+   "detail": "MoSPI data for July–September 2026; exports grew a series-high 15.3%.",
+   "source": "MoSPI",
+   "topic": "e1"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Lok Sabha passes Constitution (132nd Amendment) Bill",
+   "detail": "Proposes raising the Lok Sabha's maximum strength to 850 and new delimitation; Rajya Sabha vote pending at the time.",
+   "source": "News reports",
+   "topic": "c4"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RBI caps ATM charge at ₹23 per transaction",
+   "detail": "After free limits: 5 own-bank transactions a month; 3 other-bank in metros, 5 elsewhere.",
+   "source": "RBI",
+   "topic": "e2"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "AP now has 28 districts",
+   "detail": "Polavaram (HQ Rampachodavaram) and Markapuram districts came into force; Madanapalle became HQ of Annamayya district.",
+   "source": "The Hans India / ThePrint",
+   "topic": "e6"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "ReNew announces about ₹80,000 crore investment in AP",
+   "detail": "Planned for a data centre and clean energy projects in Andhra Pradesh.",
+   "source": "Deccan Chronicle",
+   "topic": "e6"
+  },
+  {
+   "date": "2026-10-04",
+   "title": "3D-printed housing pilot",
+   "detail": "AP began building homes with 3D concrete printing under PMAY-Gramin 2.0.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-10-04",
+   "title": "₹100 crore for Kothipalli–Narasapur rail line",
+   "detail": "AP released its contribution for the Kothipalli–Narasapur railway project.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-09-01",
+   "title": "Lok Bhavan complex in Amaravati",
+   "detail": "AP approved a ₹212.22-crore Lok Bhavan complex in Amaravati.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-08-01",
+   "title": "Swayam brand for SHG products",
+   "detail": "65 traditional products of women's self-help groups launched under the Swayam brand.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Hero MotoCorp Global Parts Centre",
+   "detail": "₹750-crore centre announced at Madanapalle, Annamayya district.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-06-01",
+   "title": "South Coast Railway Zone starts",
+   "detail": "The new zone began operations from Visakhapatnam.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-05-01",
+   "title": "₹250-crore EV infrastructure fund",
+   "detail": "AP announced a fund to expand electric-vehicle infrastructure.",
+   "source": "GKToday",
+   "topic": "p4"
+  },
+  {
+   "date": "2026-04-01",
+   "title": "Free power for weavers",
+   "detail": "Free electricity scheme for handloom and powerloom weavers began on 1 April.",
+   "source": "GKToday",
+   "topic": "p4"
+  }
+ ],
+ "alerts": [
+  {
+   "date": "2026-10-13",
+   "title": "APPSC Group-II Notification No. 37/2026 released",
+   "detail": "Brief notification for Group-II Services. Check psc.ap.gov.in for the detailed notification, application dates and exam schedule.",
+   "url": "https://psc.ap.gov.in"
+  }
+ ],
+ "examDate": {
+  "date": "2027-02-21",
+  "note": "Screening Test date as reported by news sites – confirm on psc.ap.gov.in"
+ },
+ "questions": []
+}
