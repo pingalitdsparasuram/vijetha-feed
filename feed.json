@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-12-07",
+ "version": 3,
+ "updated": "2026-12-25",
  "news": [
   {
    "date": "2026-12-01",
@@ -110,6 +110,12 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-22",
+   "title": "APPSC Group-II: correction form for submitted applications",
+   "detail": "APPSC opened corrections for already submitted Group-II applications (37/2026). This is not a reopening of applications. Check the APPSC portal for the deadline and editable fields.",
+   "url": "https://portal-psc.ap.gov.in/"
+  },
+  {
    "date": "2026-10-13",
    "title": "APPSC Group-II Notification No. 37/2026 released",
    "detail": "Brief notification for Group-II Services. Check psc.ap.gov.in for the detailed notification, application dates and exam schedule.",
@@ -118,7 +124,7 @@
  ],
  "examDate": {
   "date": "2027-02-21",
-  "note": "Screening Test date as reported by news sites – confirm on psc.ap.gov.in"
+  "note": "Screening test scheduled for 21 February 2027 in APPSC Notification 37/2026. Check APPSC for any changes."
  },
  "questions": []
 }
